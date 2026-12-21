@@ -1,0 +1,72 @@
+<!-- 
+The CSS Flex Items
+The direct child elements of a flex container automatically becomes flex items. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color:rgb(41, 161, 197);
+            border : 2px;
+            margin : 2px;
+            padding : 1px;
+            height: 80vh;
+            width : auto;
+            display : flex;
+            /* align-items: center;
+            justify-content: center; */
+            /* flex-wrap:  wrap; */
+            /* flex-direction: column-reverse; */
+            /* flex-flow: column wrap;
+         */
+        }
+        .item {
+            border : 2px ;
+            background-color: red;
+            height : 80px;
+            width : 50px; 
+            margin : 2px;
+            
+            
+        }
+        .order1{
+           flex-grow: 2;
+        }
+        .order2{
+            flex-shrink: 5;
+
+        }
+        .order5{
+            align-self:center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- The CSS properties we use for flex items are:
+         
+1) order :- The order property specifies the order of the flex items inside the flex container.
+The first flex item in the code does not have to appear as the first item in the layout.
+The order value must be a number, default value is 0.
+
+2) flex-grow :-The flex-grow property specifies how much a flex item will grow relative to the rest of the flex items.
+
+3) flex-shrink :-The flex-shrink property specifies how much a flex item will shrink relative to the rest of the flex items.
+
+4) flex-basis :-The flex-basis property specifies the initial length of a flex item.
+
+5) flex :- The flex property is a shorthand property for the flex-grow, flex-shrink, and flex-basis properties.
+
+6) align-self :- The align-self property specifies the alignment for the selected item inside the flexible container.
+The align-self property overrides the default alignment set by the container's align-items property. -->
+        <div class="item order1">1</div>
+        <div class="item order2">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item order5" >5</div>
+    </div>
+</body>
+</html>

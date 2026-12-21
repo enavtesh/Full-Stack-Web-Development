@@ -1,0 +1,68 @@
+
+
+
+html {
+  font-size: 10px;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+/* === Card container styles === */
+.card {
+  width: 300px;
+  height: 220px;
+  background-color: red;
+  border: 1px solid #000;
+  border-radius: 10px;
+}
+
+/* === Header and Footer styles === */
+.card header,
+.card footer {
+  height: 5em;
+  padding: 1em;
+}
+
+.card header {
+  background: linear-gradient(#333, #777);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.card footer {
+  background: linear-gradient(#999, #666);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.card footer p {
+  font-size: 1.5em;
+  line-height: 3em;
+  margin: 0;
+}
+
+/* === Main business card content styles === */
+.card article {
+  height: 12em;
+  background-color: rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.card h2 {
+  font-size: 2em;
+  line-height: 3em;
+  margin: 0;
+}
+
+.card article p {
+  padding-left: 1em;
+  color: #eee;
+  margin: 0;
+}
+
+.card img {
+  float: right;
+  max-height: 100%;
+}

@@ -1,0 +1,96 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <style> 
+    /* Elements slector  */
+    /* div{
+             background-color:red; 
+        }  */
+
+        /* class selector  */
+.c{
+    background-color: aqua;
+}
+/* id selector */
+#b{
+background-color: aquamarine;
+}
+
+/* child selector */
+ div > p{
+    background-color:blue ;
+} 
+
+/* Descendent selctor  */
+/* div p{
+    background-color: green;
+} */
+
+
+/* UNIVERSAL  selector : selected all the elements . */
+*{
+    margin:2px;
+    padding:0px;
+}
+
+    </style>
+</head>
+<body>
+    
+<!-- elements selectors : -->
+
+<!-- 1)CLASS SELECTOR : if we want to select particular  div so we choose class selctor  -->
+ <div class="c">
+    hello my name is navtesh rathod .
+ </div>
+ <div>
+    good morning all 
+ </div>
+
+ <!--2) Id SELECTOR  : if you want to select particular elemnts then we use id selector  -->
+  <div id="b">
+    goodnight all 
+  </div>
+
+  <!-- Differnce between "ID" and "class" selector :
+   | Feature     | Class Selector                          | ID Selector                                     |
+| ----------- | --------------------------------------- | ----------------------------------------------- |
+| Targeting   | Can be applied to **multiple elements** | Should be used on **one element only** (unique) |
+| Purpose     | General styling or grouping             | Unique element styling (e.g., logo, nav)        |
+| Reusability | **Reusable** across multiple tags       | **Not reusable** (1 per page)                   |
+ -->
+
+<!--3) CHILD SELECTOR : kisi bhi tag  k andar another tag aye aur usko highlight karna hu tab hum iska istmal krte h  -->
+<div>
+    hello 
+<p>
+    hello myself navtesh rathod .
+</p>
+</div>
+
+<!--4) DESCENDEND selector :   -->
+<div>
+    <span>
+        <p>
+            these is descendent selctor 
+        </p>
+    </span>
+</div>
+
+<!--5) UNIVERSAL selector : if we want to changes in all the elements . -->
+ <!-- *{
+  } -->
+
+
+
+  
+
+
+
+</body>
+</html>

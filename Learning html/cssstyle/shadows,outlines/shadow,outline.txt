@@ -1,0 +1,35 @@
+shadows :-
+CSS Shadow Effects
+With CSS you can add shadow to text and to elements.
+
+In these chapters you will learn about the following properties:
+
+text-shadow
+box-shadow
+
+text shadow:
+1)horizontal offset , vertical offset
+In its simplest use, you only specify the horizontal shadow (2px) and the vertical shadow (2px)
+h1 {
+  text-shadow: 2px 2px;
+}
+
+2) color
+Next, add a color to the shadow
+text-shadow{
+     2px 2px red;
+}
+
+3) blurrnes
+Then, add a blur effect to the shadow:
+tex-shadow{ 2px 2px 5px red;
+}
+
+4)spred color
+how much we need to spred the color shadow 
+text-shadow{
+    2px 2px 5px 5px red;
+}
+
+ouline: ouline is similar as border but outline can b offset border can't be (except padding )
+outline is the outer part of border

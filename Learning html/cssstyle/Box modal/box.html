@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            margin:auto;
+            padding:2px;
+            background-color: aqua;
+            
+        }
+        .box1{
+            margin:2px;
+            color:red
+        }
+        .box2{
+        margin:2px;
+        color:green;
+        padding:20px;
+        border:solid black 1px;
+        }
+        .box2:hover{
+background-color: red;
+        }
+        .box1:active{
+            color:green;
+        }
+        .box2:link{
+color:brown;
+        }
+        /* box szing : border box : aga hm khali height d rhe h tuh woh sirf content k liye hugi lakin agar apan border
+        sizing krdete h tuh usi height  (content + padding + border) bhi include hu zati h  */
+.box1{
+    height: 100px;
+ box-sizing: border-box ;
+}
+
+    </style>
+</head>
+<body>
+    <!-- box shuld be mainly like  -->
+     <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/CSS-Box-Model.png" alt="" height="200" width="200">
+
+<!-- total height , width is calculated by adding all of them : total(l+r+b+t)padding + total(l+r+b+t)margin + total(l+r+b+t)border + content -->
+
+<div class="box box1">i am box 1</div>
+<div class="box box2">i am box 2</div>
+
+<img src="https://seifi.org/_astro/sibling_collapsing.8xaH9-OR_Z1Bhgex.webp" alt="img of margin collpse ">
+
+    </body>
+</html>

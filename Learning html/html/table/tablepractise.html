@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <style>
+     table {
+            width: 80%;
+            margin: 50px auto;
+            border-collapse: collapse;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            font-family: Arial, sans-serif;
+            border : 2px solid black;
+            
+        }
+
+        /* Style header row inside 'theader' (non-standard tag but styled as requested) */
+        theader tr th {
+            background-color: #e6f0ff;
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: center;
+            font-size: larger;
+            color: blue;
+            border : 2px solid black;
+            
+        }
+
+        /* Style table body cells */
+        tbody tr td {
+            border: 1px solid black;
+            padding: 12px;
+            text-align: center;
+            font-size: 16px;
+
+        }
+
+        /* Alternate row colors */
+        tbody tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        /* Hover effect for rows */
+        tbody tr:hover {
+            background-color: #d6ebff;
+            cursor: pointer;
+            
+        }
+  </style>
+</head>
+<body>
+    
+
+<table  border="1" cellspacing="" cellpadding="5">
+    <caption style="text-align: center; font-weight: bold; font-size: 20px;">SCHOOL TIME TABLE</caption>
+    <tr>
+        <th>Day/Period</th>
+        <th>I<br>9:30-10:20</th>
+        <th>II<br>10:20-11:10</th>
+        <th>III<br>11:10-12:00</th>
+        <th>IV<br>12:00-1:30</th>
+        <th>V<br>1:30-2:20</th>
+        <th>VI<br>2:20-3:10</th>
+        <th>VII<br>3:10-4:00</th>
+    </tr>
+
+<tbody>
+<tr><td>Moday</td>
+    <td>Eng</td>
+    <td>Math</td>
+    <td> chem</td>
+    <td rowspan="6" >lunch</td>
+    <td colspan="2">lab</td>
+    <td>phy</td>
+    <td></td>
+</tr>
+
+<tr>
+    <td>Tuesday</td>
+    <td colspan="3">Lab</td>
+    <td>Eng</td>
+    <td>Che</td>
+    <td>Math</td>
+<td>sports</td>    
+</tr>
+    
+<tr>
+    <td>Wednesday</td>
+    <td>Math</td>
+    <td>Phy</td>
+    <td>Eng</td>
+    <td>Che</td>
+    <td colspan="2">Lab</td>
+    <td rowspan="2"></td>
+</tr>
+<tr><td>Thursday</td>
+<td>Phy</td>
+<td>Eng</td>
+<td>Che</td>
+<td colspan="2">Lab</td>
+<td>math</td>
+</tr>
+
+<tr><td>Friday</td>
+    <td colspan="3">Lab</td>
+    <td>Math</td>
+    <td>Che</td>
+    <td>Eng</td>
+    <td>Phy</td>
+</tr>
+
+<tr>
+    <td>Saturday</td>
+    <td>Eng</td>
+    <td>Che</td>
+    <td>Math</td>
+    <td colspan="2">Seminar</td>
+    <td>Sports</td>
+    <td></td>
+</tr>
+
+</tbody>
+
+
+
+
+</table>
+
+
+    
+</body>
+</html>

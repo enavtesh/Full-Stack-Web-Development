@@ -1,0 +1,97 @@
+<!-- Before the Flexible Box Layout module, there were four layout modes:
+
+Block, for sections in a webpage
+Inline, for text
+Table, for two-dimensional table data
+Positioned, for explicit position of an element
+CSS flexbox is supported in all modern browsers.
+
+CSS Flexbox Components
+A flexbox always consists of:
+
+a Flex Container - the parent (container) <div> element
+Flex Items - the items inside the container <div> -->
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flexbox</title>
+        <style>
+            .container{
+              border : 1px solid black ;
+              margin: 20px;
+              padding : 30px;
+              display : flex;
+              height : 50vh;
+
+              /* display flex is always applied on container , not for particular items
+               */
+              justify-content : space-around; 
+              /* item always move in flex direction and by default the flex direction is left and right , 
+              justify-content : chech the MAIN AXIS direction it may left to right or top to bottom 
+              and the direction where elemnets or items are lie perpendicular these is called CROSS AXIS.*/
+               
+              align-items : center;
+              /* flex-direction: column; */
+              /* flex-direction: ; */
+              flex-wrap: wrap;
+
+              /* differnces between align item and align content : 
+              ALIGN-ITEM : used for single line 
+              ALIGN-COCNTENT : used for more then one item . */
+                align-content: center;
+
+                /* flex-flow : these properties is used for showing display 
+                flex and flex direction*/
+                flex-flow: row wrap ;
+                
+            }
+            .item{
+                flex-grow: 1;
+                background-color : red;
+                border : 2 px solid black;
+                height : 80px;
+                width : 80px;
+                margin : 2px;
+                padding : 2px;
+            }
+            .item1{
+                flex-grow: 2;
+            }
+            /* order jitna jyada utna last m item ayega m order jitna kam utna pehle  */
+            .order-1{
+                order:1;
+            }
+            .order-2{
+                order:2;
+
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="item item1">1</div>
+            <div class="item">2</div>
+            <div class="item order-1">3</div>
+            <div class="item order-2">4</div>
+            <div class="item order-3">5</div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+            <div class="item"></div>
+        </div>
+    </body>
+    </html>

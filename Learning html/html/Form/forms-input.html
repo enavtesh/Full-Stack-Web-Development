@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- HTML Input Types
+Here are the different input types you can use in HTML:
+
+<input type="button">
+<input type="checkbox">
+<input type="color">
+<input type="date">
+<input type="datetime-local">
+<input type="email">
+<input type="file">
+<input type="hidden">
+<input type="image">
+<input type="month">
+<input type="number">
+<input type="password">
+<input type="radio">
+<input type="range">
+<input type="reset">
+<input type="search">
+<input type="submit">
+<input type="tel">
+<input type="text">
+<input type="time">
+<input type="url">
+<input type="week">
+Tip: The default value of the type attribute is "text".
+
+ -->
+<form>
+<!-- text -->
+ <label for="CAR">CAR</label>
+ <input type="text" id="CAR" name="vechile1" placeholder="volvo"><br><br>
+ <input type="submit" vlaue="submit" style="font-size:large ; color:red ;">
+
+ <!-- password -->
+<label for="psw">password</label>
+<input id="psw" type="password" placeholder="enter your password atleast 8 digit">
+
+<!-- submit -->
+<form action="/action_page.php">
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname" value="John"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname" value="Doe"><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+<!-- RESET :when we want to clear our whole details , resubmiit our form we use reset  -->
+<form>
+<label for="fname">first name</label>
+<input type="text" id="fname" placeholder="enter first name" required>
+
+<label for="lname">last name</label>
+<input type="text" id="lname" placeholder="enter last name" required>
+
+<input type="reset" value="reset">
+</form>
+
+
+
+<!-- RADIO BUTTON : We can only chose one option through these button . -->
+ <form>
+<label for="HTML">HTML</label>
+<input type="radio" id="HTML" name="fav_language" value="HTML">
+
+<label for="CSS">CSS</label>
+<input type="radio" id="CSS" name="fav_language" value="CSS">
+
+<label for="HTML">JS</label>
+<input type="radio" id="HTML" name="fav_language" value="JS"><br>
+
+<input type="submit" value="submit"><br>
+
+<input type="reset" value="reset">
+
+<!-- CHECK BOX BUTTON  -->
+ 
+<label for="HTML">HTML</label>
+<input type="checkbox" id="HTML" name="fav_language" value="HTML">
+
+<label for="CSS">CSS</label>
+<input type="checkbox" id="CSS" name="fav_language" value="CSS">
+
+<label for="HTML">JS</label>
+<input type="checkbox" id="HTML" name="fav_language" value="JS"><br>
+
+<input type="submit" value="submit"><br>
+
+<input type="reset" value="reset"><br>
+
+<!-- COLOR -->
+
+  <label for="favcolor">Select your favorite color:</label>
+  <input type="color" id="favcolor" name="favcolor"><br>
+
+  <!-- DATE -->
+
+  <label for="DOB">date</label>
+  <input type="date" id="DOB" placeholder="enter DOB" rquired><br>
+
+  <!-- E-mail -->
+<label for="E-mail">E-mail</label>
+<input type="email" id="E-mail" placeholder="xyz@gmail.com" required>
+
+<!-- IMAGE -->
+<label for="image">Upload image</label>
+<input type="image" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQykzoZeCE0p7LeuyHnLYCdPP2jju9d5PaMeA&s" alt="submit" width="200px" height="200px">
+  
+<!-- NUMBER -->
+<label for="phno'">telephno'</label>
+<input type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required>
+
+
+<!-- FILE -->
+<label for="resume">Upload Resume:</label>
+<input type="file" id="resume" name="resume" required>
+
+
+
+
+
+
+
+
+</form>
+</body>
+</html>
