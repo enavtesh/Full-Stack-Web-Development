@@ -1,0 +1,220 @@
+position : The position property specifies the type of positioning method used for an element (static, relative, fixed, absolute or sticky).
+
+The position Property
+The position property specifies the type of positioning method used for an element.
+
+There are five different position values:
+
+1)static
+2)relative
+3)fixed
+4)absolute
+5)sticky
+Elements are then positioned using the top, bottom, left, and right properties.
+ However, these properties will not work unless the position property is set first.
+  They also work differently depending on the position value.
+
+
+
+# STATIC : by defaul position is static Static positioned elements are not affected by the top, bottom, left, and right
+ properties.
+An element with position: static; is not positioned in any special way; it is always positioned according to the 
+normal flow of the page:
+
+------------------------------------------------------------------------------------------------------------------
+# RELATIVE : An element with position: relative; is positioned relative to its normal position.
+Setting the top, right, bottom, and left properties of a relatively-positioned element will cause it to be adjusted away
+ from its normal position. Other content will not be adjusted to fit into any gap left by the element.
+
+
+or
+Element normal flow me rehta hai
+Lekin top, left, right, bottom ke through thoda move kar sakte ho
+Isko use karte hain jab tum iske andar kisi absolute element ko set karna chahte ho
+
+📌 Kab use karein:
+
+html:-
+
+<div class="card">
+  <div class="badge">🔥</div>
+</div>
+
+
+css:-
+
+.card {
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+---------------------------------------------------------------------------------------------------
+#ABSOLUTE : the position changes accr to parent box , text , etc .
+An element with position: absolute; is positioned relative to the nearest positioned ancestor 
+(instead of positioned relative to the viewport, like fixed).
+
+
+or
+Ye element layout se nikal jata hai (float karta hai)
+Ye us element ke hisaab se position hota hai jo relative ya absolute ho
+Agar parent me position: relative nahi diya, to ye body se position lega
+
+📌 Kab use karein:
+Image ke upar "play button"
+Card ke top-right me badge
+Tooltip ya popup show karna
+
+However; if an absolute positioned element has no positioned ancestors, 
+it uses the document body, and moves along with page scrolling.
+-----------------------------------------------------------------------------------------------
+#STICKY :
+Element normal flow me rehta hai
+Lekin ek scroll point ke baad screen pe chipak jata hai
+
+📌 Kab use karein:
+Sticky headers in long list
+Section titles that stay visible
+----------------------------------------------------------------------------------------------------
+#FIXED:
+Element screen ke hisab se set hota hai
+Scroll karne par bhi wahi rehta hai
+
+📌 Kab use karein:
+Sticky navbar jo scroll par bhi dikhe
+"Back to Top" button
+Chat button screen ke corner me
+
+
+
+# DIFFERENCE BETWEEN POSITION STCKY AND FIXED:
+_____________________________________________________________________________
+|Feature	        |       sticky	         |   fixed            
+|___________________________________________________________________________
+|Scrolls  with page |	Yes, until threshold |	  No                       
+|___________________________________________________________________________
+|Needs   top, left  |           Yes	         |    Yes
+|______________________________________________________________________________
+|Relative-to	    |   Parent container     |  Viewport
+|                   |     boundaries	     |    
+|______________________________________________________________________________                                           
+|Removed from flow	|         No	         |    Yes
+|Common use	        |Table headers, sections |	Sticky navbars, chat buttons
+|________________________________________________________________________________
+
+
+
+** #position : Filter , Perspective or Transform : 
+
+the box is always changes its position respective parent box .
+---------------------------------------------------------------------------------------------
+
+
+
+ 1. Fixed size use kar rahe ho (like px, vh, vw)
+Example:
+
+css
+Copy
+Edit
+.box {
+  height: 90vh;
+  width: 50vw;
+}
+Yahan vh (viewport height) aur vw (viewport width) use kiya gaya hai — ye size screen ke percentage par
+ based hote hain, lekin agar content zyada ho jaye to ye adjust nahi hote.
+
+Agar tum left: 150px ya top: 280px jaise fixed values lagate ho, to wo har screen pe same rahenge, 
+jo mobile mein tod dete hain layout.
+
+❌ 2. Tum position: absolute ya relative use kar rahe ho sab jagah
+
+position: absolute ka matlab hota hai:
+Wo element layout flow se nikal gaya
+Dusre elements usse takkar kha sakte hain
+Screen chhoti hoti hai to sab kuch overlap hone lagta hai
+
+Example:
+
+css
+Copy
+Edit
+.button {
+  position: absolute;
+  top: 400px;
+}
+Yeh har screen pe exactly 400px pe hi hoga — chahe mobile ho ya desktop.
+
+❌ 3. Media queries use nahi kar rahe ho
+Media query batata hai CSS ko:
+
+"Agar screen chhoti ho jaaye to alag styling lagao"
+
+Tumhare code mein media query nahi hai, to tumhara layout har screen pe same lagta hai.
+
+✅ Solution kya hai?
+✅ 1. Flexbox ya Grid use karo — layout break nahi hota
+Instead of position: absolute, use:
+
+css
+Copy
+Edit
+display: flex;
+flex-direction: column;
+✅ 2. Responsive units use karo — like %, em, rem
+Example:
+
+css
+Copy
+Edit
+width: 100%;
+max-width: 500px;
+Matlab screen ke hisab se adjust hoga, lekin 500px se zyada nahi hoga.
+
+✅ 3. Media Queries Add karo
+Example:
+
+css
+Copy
+Edit
+@media (max-width: 600px) {
+  .box {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .btn {
+    font-size: 14px;
+  }
+}
+Ye CSS sirf tab apply hogi jab screen 600px ya usse chhoti hogi (mobile screen).
+
+✅ 4. Position sirf special cases mein use karo
+Jaise:
+
+Button ko image ke upar rakhna
+
+Text ko image corner mein show karna
+
+Normal layout ke liye position: absolute se bachna chahiye
+
+🔁 Recap — Jab display change ho to layout adjust ho, iske liye:
+Kaam	Use karo
+Layout banana	flex, grid
+Button ya tag center karna	text-align: center, justify-content: center
+Adjust on screen size	@media (max-width: 600px)
+Responsive size	width: %, max-width, rem units
+
+✅ Summary: When to Use Which
+_________________________________________________________
+Use case	                    |         Position to use |
+______________________________|_________________________|
+Text/button over an image	    |            absolute     |
+Floating navbar or button	    |             fixed       |   
+Sticky header while scrolling |	            sticky      |
+Slightly move element from spot|	         relative     |
+Default layout flow	          |             static      |
+_________________________________________________________
+

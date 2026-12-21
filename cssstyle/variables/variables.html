@@ -1,0 +1,62 @@
+<!-- there are two type of varianbles in css:
+ 1) global vairable : which define in root 
+ 2) local variable : which define inside the code if there is no global variable is present -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variables</title>
+    <style>
+        :root{
+            --color: red;
+            --secolor: rgb(235, 86, 17);
+            --defpad: 30px ;
+            --defop: 0.2;
+        }
+
+.box{
+    background-color:aqua;
+
+}
+.container{
+    /* we us the golobal varobale to changes the color */
+    background-color: var(--color);
+}
+ul{
+    display:flex;
+}
+ul li{
+    color:red;
+     border: 1px rgba(rgb(218, 154, 17), green, blue, alpha);
+  
+}
+ul li:first-child{
+background-color: var(--secolor);
+
+}
+ul li:nth-child(3){
+    background-color: bisque;
+    /* opacity: 0.4; */
+    opacity:var(--defop)
+}
+li{
+     /* padding:20px; */
+padding:var(--defpad)    
+}
+
+
+    </style>
+ </head>
+ <body>
+    <div class="box">
+        <ul>
+            <li>Home</li>
+            <li>About us</li>
+            <li>contact info</li>
+        </ul>
+        <div class="container">Lorem ipsum dolor sit, amet consectetur adipisicing elit. In veritatis facere, fuga delectus laudantium, esse quod dolor consequuntur distinctio, adipisci error ab. Consequatur veritatis dolor et fuga sequi ducimus officiis eos obcaecati.</div>
+    </div>
+ </body>
+ </html>

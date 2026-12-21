@@ -1,0 +1,116 @@
+<!-- The CSS Flex Container
+Like we specified in the previous chapter, this is a flex container (the blue area) with three flex items: -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            background-color:rgb(41, 161, 197);
+            border : 2px;
+            margin : 2px;
+            padding : 1px;
+            height: 80vh;
+            width : auto;
+            display : flex;
+            /* align-items: center;
+            justify-content: center; 
+             flex-wrap:  wrap; 
+            /* flex-direction: column-reverse; */
+            flex-flow: column wrap;
+        
+        }
+
+        .item{
+            background-color: rgb(230, 149, 186);
+            border : 2px ;
+            height : 20px;
+            width : auto ;
+            padding : 2px ;
+            margin : 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- The CSS properties we use for the flex container are:
+
+flex-direction
+flex-wrap
+flex-flow
+justify-content
+align-items
+align-content
+   ------------------------------------------------------------------------------------------------------------------------------------------------------ 
+    The CSS flex-direction Property :-
+The flex-direction property specifies the display-direction of flex items in the flex container.
+
+The flex-direction property can have one of the following values:
+
+row
+column
+row-reverse
+column-reverse
+---------------------------------------------------------------------------------------------------------------------------------------------
+The CSS flex-wrap Property :-
+The flex-wrap property specifies whether the flex items should wrap or not, if there is not enough room for them on one flex line.
+
+The flex-wrap property can have one of the following values:
+
+nowrap
+wrap
+wrap-reverse
+-----------------------------------------------------------------------------------------------------------------------------------------------
+The CSS flex-flow Property :-
+The flex-flow property is a shorthand property for setting both the flex-direction and flex-wrap properties.
+-----------------------------------------------------------------------------------------------------------------------------------------------------
+The justify-content property :-
+it is used to align the flex items when they do not use all available space on the main-axis (horizontally).
+The justify-content property can have one of the following values:
+
+center
+flex-start
+flex-end
+space-around
+space-between
+space-evenly
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+The CSS align-items Property :-
+The align-items property is used to align the flex items when they do not use all available space on the cross-axis (vertically).
+
+The align-items property can have one of the following values:
+
+center
+flex-start
+flex-end
+stretch
+baseline
+normal
+------------------------------------------------------------------------------------------------------------------------------------------
+The CSS align-content Property :-
+The align-content property is used to align the flex lines.
+
+The align-content property is similar to align-items, but instead of aligning flex items, it aligns the flex lines.
+
+The align-content property can have one of the following values:
+
+center
+stretch
+flex-start
+flex-end
+space-around
+space-between
+space-evenly
+
+Example -->
+    <div class=" container">
+    <div class="item">item 1</div>
+    <div class="item">item 2</div>
+    <div class="item">item 3</div>
+    <div class="item">item 4</div>
+    <div class="item">item 5</div>
+    </div>
+</body>
+</html>

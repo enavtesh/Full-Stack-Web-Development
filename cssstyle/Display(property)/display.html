@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display property in CSS</title>
+<style>
+    *{
+        margin:0px;
+        padding:0px;
+
+    }
+.box{
+    margin:20px;
+    border:2px solid black;
+    padding : 2px;
+      /* display:inline;   */
+     /* display : block; */
+      display : inline-block; 
+
+    width:auto;
+}
+
+
+/* display : none
+ Hiding an element can be done by setting the display property to none. 
+ The element will be hidden, and the page will be displayed as if the element is not there: */
+.box3{
+    margin:auto;
+    padding:20px;
+    border:2px solid green;
+
+    /* display : none if your want to apply remove comment  */
+
+}
+
+
+/* visibility:hidden; also hides an element.
+However, the element will still take up the same space as before.
+ The element will be hidden, but still affect the layout: */
+.box4{
+    margin:20px;
+    padding:20px;
+    border:2px solid yellow;
+     /* visibility: hidden;   if you want to aplly remove comment */
+}
+
+
+.box5{
+    margin:auto;
+    padding:20px;
+    border:2px solid red; 
+    display : flex;
+   
+}
+.box5 > *{
+    border: 1px solid green;
+
+}
+
+
+</style>
+</head>
+<body>
+    <!-- display for inline , block , inline-block. -->
+<div class="box">hello myself navtesh rathod </div>    
+<div class="box">hell myself medhavi rathod </div>
+<span>hello everybody </span>
+<img src="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_display/Block_and_inline_layout_in_normal_flow/mdn-horizontal.png" alt="">
+<!-- display prperties :The display property defines how a box and any boxes inside it behave.
+ 1) display: none ;  
+ 2) visblity : hidden ; 
+ 3) display : flex (the flex container behaves like a block element:) 
+ 4) display : grid ;-->
+ 
+
+ <!-- display : none -->
+ <div class="box3">i am box 3</div>
+ <!-- visblity -->
+<div class="box4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus aspernatur, natus assumenda et magnam rerum?
+     Amet suscipit tempora voluptatum id inventore culpa autem accusamus optio facilis repudiandae maiores porro quo architecto dolores 
+     blanditiis deleniti aperiam tenetur, perspiciatis ex. Autem optio accusamus error facere laudantium nam voluptatibus commodi, quos
+      sunt asperiores velit fugiat, eos sed numquam nemo, ea nobis unde. Dolore, ratione nulla! Magni fugiat voluptates, eveniet similique 
+      tempora placeat numquam laborum dolorum odit eaque ipsam, nihil libero? Consequatur voluptates accusantium placeat mollitia nemo iusto! Magnam tenetur exercitationem recusandae dolor
+       laborum quidem, rem asperiores nihil officia. Necessitatibus cupiditate iste nam molestiae animi, similique mollitia. Porro, exercitationem! Alias laboriosam doloremque tempora nemo unde, nulla voluptatibus optio aspernatur odio rem dolor veniam dignissimos tempore est distinctio labore, eius explicabo modi asperiores, excepturi nobis maxime beatae. Qui maiores maxime animi saepe architecto, natus sunt iure vitae illo cum accusantium aspernatur odio repellendus minus alias unde blanditiis corporis esse tenetur sapiente consectetur. Sint praesentium at repudiandae, quas reprehenderit sunt aut sit esse, quia dicta alias modi deserunt aspernatur repellendus eligendi iste nihil velit veniam maiores beatae delectus dolor necessitatibus nesciunt. Officiis eligendi itaque obcaecati ipsum, esse sint ad sit architecto non sunt quasi ab adipisci hic beatae dolores aliquid omnis eos unde? Laborum possimus, numquam quidem quaerat suscipit, ut fuga sapiente aspernatur odit veritatis cumque dolor, pariatur eius. Aut dolor quaerat obcaecati odio, perferendis beatae delectus maiores.</div>
+<!-- flex property  -->
+<div class="box5">
+    <div>i am box 5</div>
+<div>i am box 6</div>
+<div><div>i am box 7</div>
+<div>i am box 8</div></div>
+
+</div>
+
+<!-- for more properties :-->
+ <a href=" https://developer.mozilla.org/en-US/docs/Web/CSS ">mdn web docs
+
+ </a>
+
+</body>
+</html>

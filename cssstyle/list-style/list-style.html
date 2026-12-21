@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>list style</title>
+    <style>
+
+    nav ul {
+      list-style: none; /* Remove default bullets */
+      padding-left: 0px;
+    
+    }
+
+    nav ul li {
+      position: relative;
+      padding-left: 30px; /* Space for the image */
+      margin-bottom: 10px;
+    }
+
+    nav ul li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 20px;        /* 🔧 Control size here */
+      height: 20px;
+      background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTc9APxkj0xClmrU3PpMZglHQkx446nQPG6lA&s'); /* Fire icon */
+      background-size: cover;
+      background-repeat: no-repeat;
+      
+    
+    } 
+    /* nav ul {
+    padding: 0px;
+    list-style : none;
+    } */
+    /* nav ul li {
+      position:relative;
+      margin-bottom: 8px;
+    } */
+
+    /* nav ul li::before {
+      ****content: "window + . (eg:😊) used for emoji ";
+      position: absolute;
+      left: -1.5em;
+    } */
+
+
+
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About us </li>
+            <li>contact</li>
+        </ul>
+    </nav>
+</body>
+</html>

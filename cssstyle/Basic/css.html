@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- Cascading Style Sheets (CSS) is used to format the layout of a webpage.
+
+With CSS, you can control the color, font, the size of text, the spacing between elements, 
+how elements are positioned and laid out, what background images or background colors are to be used, 
+different displays for different devices and screen sizes, and much more! -->
+
+
+<!-- Tip: The word cascading means that a style applied to a parent element will also apply to all 
+ children elements within the parent. So, if you set the color of the body text to "blue", all headings,
+  paragraphs, and other text elements within the body will also get the same color (unless you specify something else)!
+ -->
+
+<!-- css syntax :  -->
+ <img src="https://www.w3schools.com/css/img_selector.gif" alt="css syntax">
+
+
+<!-- CSS can be added to HTML documents in 3 ways:
+
+1) INLINE - by using the style attribute inside HTML elements
+2) INTERNAL - by using a <style> element in the <head> section
+3) EXTERNAL - by using a <link> element to link to an external CSS file
+The most common way to add CSS, is to keep the styles in external CSS files. . -->
+
+
+
+
+<!-- 1)  INLINE CSS :
+->An inline CSS is used to apply a unique style to a single HTML element.
+->An inline CSS uses the style attribute of an HTML element.
+->The following example sets the text color of the <h1> element to blue, 
+and the text color of the <p> element to red: -->
+
+<h1 style="color:blue;">A Blue Heading</h1>
+
+<p style="color:red;">A red paragraph.</p>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+<!-- 2_INTERNAL CSSInternal CSS
+An internal CSS is used to define a style for a single HTML page.
+
+An internal CSS is defined in the <head> section of an HTML page, within a <style> element.
+
+The following example sets the text color of ALL the <h1> elements (on that page) to blue,
+     and the text color of ALL the <p> elements to red. In addition, 
+        the page will be displayed with a "powderblue" background color: 
+  -->
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body { background-color: whitesmoke;
+border: 0cqmin;
+}
+h1{
+    font-size: large; text-shadow: blueviolet; font-family: "calibri";
+    font-style: italic; color :brown;
+}
+p{
+     font-size: large; text-shadow: blueviolet; font-family: "calibri";
+    font-style: italic; color : black; font-weight: 800;
+}
+
+
+</style>
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+
+
+
+
+<!-- 3) EXTERNAL CSS : When css page is externaly applied in a page then we use external css
+ style .css new page 
+ <link rel"stylesheet" href="style.css" >  
+  -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+
+
+
+

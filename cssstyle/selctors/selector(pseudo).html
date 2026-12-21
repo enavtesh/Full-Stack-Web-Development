@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+/* pseudo seletor  */
+a:link{
+    color: yellow;
+}
+a:visited{
+    color:green;
+}
+a:hover{
+ background-color: red;
+ color:grey;   
+}
+a:active{
+    background-color: aqua;
+    
+}
+pre:first-child{
+    background-color: beige;
+}
+pre:nth-child(2){
+    color:red;
+}
+
+</style>
+</head>
+<body>
+    <!--  PSEUDO  selctor : if we wants to styling the link then we use pseudo selctor 
+
+For example, it can be used to:
+Style an element when a user moves the mouse over it
+Style visited and unvisited links differently
+Style an element when it gets focus
+Style valid/invalid/required/optional form elements.
+
+SYNTAX:
+selector:pseudo-class {
+  property: value;
+
+  types of pseudo selctor :
+  1) unvisited link -> a:link
+  2) visited link -> a:visited
+  3) mouse over link -> a:hover
+  4) selected link -> a:active 
+  5) child selector -> p:first-child
+}-->
+  
+<a href="https://www.Google.com" target="_blank">Google.com</a><br>
+<a href="https://www.Facebook.com">Facebook.com</a><br>
+<a href="https://wwww.youtube.com">Youtube.com</a>
+<main class="one">
+    <pre>i am first one </Pre>
+    <pre>i am second one </pre>
+    
+</main>
+</body>
+</html>

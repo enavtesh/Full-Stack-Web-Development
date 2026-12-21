@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #477fa0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .card {
+      background-color: #fff;
+      width: 320px;
+      border-radius: 16px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      padding: 20px;
+    }
+    .card img{
+        width:100%;
+        height:200px ;
+          object-fit: cover;
+      border-radius: 12px;
+    }
+    
+    .tags {
+      margin-top: 15px;
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: #f0f4f8;
+      color: #555;
+      font-size: 12px;
+      padding: 5px 10px ;
+      border-radius: 20px;
+      margin-right: 8px;
+    }
+
+    .card h2 {
+      margin-top: 15px;
+      font-size: 22px;
+      color: #1e1e1e;
+    }
+
+    .card p {
+      margin-top: 10px;
+      font-size: 14px;
+      line-height: 1.5;
+      color: #667;
+    }
+
+    .btn-wrapper {
+  text-align: center;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #e6f0ff;
+  color: #007bff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 14px;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+      
+
+
+    </style>
+
+</head>
+
+<body> 
+ <div class="card">
+    <img src="https://www.shutterstock.com/image-photo/young-man-sitting-alone-outdoor-260nw-363786755.jpg" alt="Nature Image">
+    
+    <div class="tags">
+      <span class="tag">Nature</span>
+      <span class="tag">Lake</span>
+    </div>
+
+    <h2>Lago di Braies</h2>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+      Consectetur sodales morbi dignissim sed diam pharetra vitae ipsum odio.</p>
+    <div class="btn-wrapper">
+     <a href="#" class="btn">Read More</a>
+
+     
+      <!-- What href="#" Means
+href → "hypertext reference" (link ka destination)
+
+# → refers to the top of the current page (like id="top")
+
+So, when you click on it, the page will scroll to the top.
+
+✅ Why We Use It (in development):
+Reason	Explanation
+🔧 Placeholder	Jab abhi link ka real URL decide nahi hua
+🧪 Design purpose	Button dikhana hai, par usme link ka kaam baad mein add karenge
+🚫 Avoid default navigation	JS se handle karenge, par HTML me valid <a> chahiye
+
+❌ Problem:
+Click karte hi page top par jump karta hai — which may be undesired.
+
+✅ How to avoid that (JS way):
+html
+Copy
+Edit
+<a href="#" onclick="event.preventDefault()">Read More</a>
+This prevents it from jumping to the top.
+
+Or, better:
+
+html
+Copy
+Edit
+<button class="btn">Read More</button>
+Use <button> when you're not linking to another page, just doing an action (like opening a modal).
+
+🔚 Summary:
+Code	What it does	Use when
+<a href="#">	Jumps to top	Placeholder for real link
+<a href="page.html">	Navigates to page	Actual navigation
+<button>	Runs JS or action	Not navigating anywhere -->
+
+
+   </div>
+
+    
+
+</body>
+
+</html>

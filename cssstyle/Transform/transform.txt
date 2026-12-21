@@ -1,0 +1,35 @@
+CSS 2D Transforms Functions
+With the CSS transform property you can use the following 2D transformation functions:
+
+translate()
+rotate()
+scaleX()
+scaleY()
+scale()
+skewX()
+skewY()
+skew()
+matrix()
+____________________________________________________________________________________
+
+1)The CSS translate() Function
+Translate
+The translate() function moves an element from its current position (according to the parameters given for the X-axis and the Y-axis).
+
+The following example moves the <div> element 50 pixels to the right, and 100 pixels down from its current position:
+
+example
+div {
+  transform: translate(50px, 100px);
+}
+____________________________________________________________________________________
+2)The CSS rotate() Function
+Rotate
+The rotate() function rotates an element clockwise or counter-clockwise according to a given degree.
+
+The following example rotates the <div> element clockwise with 20 degrees:
+
+Example
+div {
+  transform: rotate(20deg);
+}

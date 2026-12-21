@@ -1,0 +1,11 @@
+body { background-color: whitesmoke;
+border: 0cqmin;
+}
+h1{
+    font-size: large; text-shadow: blueviolet; font-family: "calibri";
+    font-style: italic; color :brown;
+}
+p{
+     font-size: large; text-shadow: blueviolet; font-family: "calibri";
+    font-style: italic; color : black; font-weight: 800;
+}

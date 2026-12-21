@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            border:1px solid black ;
+            height: 100vh;
+            width : 80vw;
+            
+
+        }
+        .box{
+border: 1px solid green ;
+height:20vh;
+width:20vw;
+
+
+/* animation-name: animation;
+animation-timing-function: ease-in-out;
+animation-duration: 3s;
+animation-delay: 3s;
+animation-iteration-count: infinite;
+animation-direction: reverse;
+animation-play-state: running; 
+animation-fill-mode: forward
+animation-fill-mode : makes the animation at the current postion(backward) or stay after complete duration at same postion */
+
+/* animation: name duration timing-function delay iteration-count direction fill-mode; */
+animation: animation 2s ease-in-out 3s 1 
+           , identifier 2s ease-in-out 3s 1;
+
+        }
+        @keyframes animation{
+            from{
+                background-color: red;
+
+            }
+            to{ background-color: yellow;
+                transform:translateX(1000px)
+            }
+        }
+          @keyframes identifier {
+                0%{transform: rotate(100deg);}
+                20%{transform: rotate(220deg);}
+                50%{transform: rotate(360deg);}
+                80%{transform: rotate(720deg);
+                }
+                100%{transform: rotate(100deg);}
+            }
+    </style>
+</head>
+<body>
+        <div class="container">
+        <div class="box">box1</div>
+    </div>
+</body>
+</html>
