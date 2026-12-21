@@ -1,0 +1,104 @@
+<!-- 
+
+1. What is API?
+API stands for Application Programming Interface.
+
+API ek medium ya bridge hai jo do different applications ko ek dusre ke saath communicate karne
+ mein help karta hai.
+
+ 2. ==========API ki zarurat kyun hoti hai?===============
+Maan lo tum ek Weather App bana rahe ho.
+
+Tum chahte ho ki user Jaipur search kare aur usko ye information mile:
+- Current temperature
+- Humidity
+- Wind speed
+- Weather condition
+Lekin tumhare paas weather ka real-time data nahi hai.
+
+Toh tum weather service ki API use karoge.
+
+Tumhari application API ko request bhejegi aur API server se weather data lekar response return karegi.
+
+3. =============API kaise work karti hai?==================
+API ki working ko 5 steps mein samjho:
+
+1. Client Request =>  User application mein data maangta hai, jaise Jaipur ka weather.
+
+2. API Request =>   JavaScript API endpoint par request send karti hai.
+
+3. Server Processing => server request receive karta hai aur database ya kisi service se data nikalta hai
+
+4. API Response =>  Server response return karta hai, usually JSON format mein.
+
+5. Display Data =>  JavaScript response ko receive karke webpage par display karti hai.
+
+5.=============== API ke important terms=================
+
+API samajhne ke liye ye terms bahut important hain:
+
+Term	                    Meaning
+Client              	Jo request send karta hai
+Server	                Jo request process karta hai
+Endpoint            	API ka specific URL
+Request	                Server ko bheja gaya message
+Response	            Server se mila result
+JSON	                Data exchange ka common format
+HTTP	                Communication protocol
+
+API Key	API access ke liye use hone wala credential
+
+6. Types of API Methods (HTTP Methods)
+Jab JavaScript server ke saath communicate karti hai, toh different operations ke liye different HTTP methods use hote hain.
+
+============= Mainly 5 methods important hain: ===============
+
+GET => Data receive karna => Server se data lene ke liye use hota hai.
+Example: Users ki list fetch karna.
+
+POST => New data create karna => Server par new data send karne ke liye.
+Example: New user registration.
+
+PUT => Complete data update karna => Existing resource ko completely replace/update karne ke liye.
+
+PATCH => Partial data update karna => Sirf selected information update karne ke liye.
+Example: Sirf username change karna.
+
+DELETE => Data delete karna => Server se existing data remove karne ke liye.
+
+===============JSON ka full form hai JavaScript Object Notation.===============================
+JSON ek data format hai jiska use client aur server ke beech data exchange karne ke liye hota hai.
+
+Important: 
+JSON aur JavaScript Object similar dikhte hain, lekin JSON ek text-based data format hai.
+JSON mein property names aur string values double quotes mein hoti hain.
+
+-->
+
+<!-- old method to run APi request -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const xhr = new XMLHttpRequest();
+
+xhr.open('GET', 'https://api.example.com/users');
+
+xhr.onreadystatechange = function () {
+    if (xhr.readyState === 4) {
+        console.log(xhr.responseText);
+    }
+};
+
+xhr.send();
+</script>
+</html>
+

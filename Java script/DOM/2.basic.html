@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="head" , id="hello">
+        <div class="inner">Hello 1</div>
+        <div class="inner">Hello 2</div>
+        <div class="inner">Hello 3</div>
+        <div class="inner">Hello 4</div>
+        <p> hello my name is navtesh </p>
+    </div>
+</body>
+<script>
+    // ======================how can we acccess the dom==================================================
+
+    // The browser provides a global object called document that lets you access the webpage's DOM.
+
+    console.log(document) // in console it will give the whole Html page
+    console.log(document.title)
+    console.log(document.body)
+
+   console.log( document.title = "hello my name is navtesh") // manipulate the name if title 
+   console.log(document.title) // hello my name is navtesh 
+
+
+//===================== Selecting the Html Element using Dom concept ==============================
+
+// =========== 1) using its "id"  ===============
+
+const parent = document.getElementById('hello')// Selects one element using its ID
+console.log(parent);
+
+// =========== 2) using it's classname || class = undefined =================
+
+const className = document.getElementsByClassName('head');
+console.log(className); // HTML Collection
+
+// const Class = document.getElementByClass('head')
+// console.log(Clas) // showing error 
+
+// =================== 3) select the first matching element using CSS Selector ==================
+// id access => uses( " #" )
+// class access => uses( " ." )
+// select direct with tag if no class and Id
+
+const acces = document.querySelector('.inner')
+console.log(acces) // it will give me the access of first inner => (hello 1)
+
+// ================4)  select all the matching element using CSS selector ==========================
+
+const messages = document.querySelectorAll(".inner");
+console.log(messages); // Node list =>This returns a static NodeList containing the all matching elements.
+console.log(messages[0])
+console.log(messages[1])
+//  ==== we can also apply loop to access all the element ===
+
+messages.forEach((item) => console.log(item.innerText)) // it will print the all whole text written in each same class
+messages.forEach((item) => console.log(item.innerHTML)) // it will print the whole html text 
+
+
+/* D. Other selection methods
+========Method	What it selects=====
+
+getElementById("title")          	Element with the given ID
+getElementsByClassName("message")	Elements with that class
+getElementsByTagName("p")	        Elements with that tag
+querySelector(".message")	        First matching element
+querySelectorAll(".message")	    All matching elements
+
+*/
+
+
+</script>
+</html>

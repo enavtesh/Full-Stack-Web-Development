@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Propogation</title>
+</head>
+<body>
+    <h2>Propogation</h2>
+
+<div id="parent">
+    Parent
+    <button id="child">Click Me</button>
+    <a href="https://www.google.com/" id="Google">Google</a>
+</div>
+
+</body>
+<script>
+// ================Event Propogation ====================
+/*
+Event Propagation in JavaScript means the process by which an event travels through the 
+DOM (Document Object Model) when an event occurs on an HTML element.
+
+In simple words:
+
+When you click on an element, the event doesn't necessarily stay on that element. 
+It can travel through its parent and child elements.
+
+There are two main types of Event Propagation:
+
+1. Event Bubbling (Child → Parent) => When an event occurs on a child element, it first executes
+ on the child and then movesupward to its parent elements.
+ 
+ Third Argument => false
+
+ 2. Event Capturing (Parent → Child) => In event capturing, the event travels from the parent 
+ element down to the child element.
+
+To enable capturing, we pass true as the third argument of addEventListener().
+*/
+
+// ========================== Event Bubbling ====================================
+document.getElementById("parent").addEventListener("click", function(e)  {
+    console.log("Parent clicked");
+},false);
+
+document.getElementById("child").addEventListener("click", function(e)  {
+    console.log("child clicked");
+},false);
+
+// ============================ Event Capturing ==============================
+document.getElementById("parent").addEventListener("click", function(e)  {
+    console.log("Parent clicked");
+}, true);
+
+document.getElementById("child").addEventListener("click", function(e) {
+    console.log("Child clicked");
+}, true);
+
+//========================= Stoping the event Propagation ===========================
+document.getElementById("parent").addEventListener("click", function(e)  {
+    console.log("Parent clicked");
+},false);
+
+document.getElementById("child").addEventListener("click", function(e)  {
+    console.log("child clicked");
+    e.stopPropagation();
+},false);
+
+// ============================ Prevent Default ==================================
+document.getElementById("Google").addEventListener("click", function(e)  {
+    e.preventDefault();
+    console.log("child clicked");
+    e.stopPropagation();
+},false);
+</script>
+</html>

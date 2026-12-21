@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript DOM Events</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        #parent {
+            background-color: lightblue;
+            padding: 30px;
+            margin-top: 20px;
+        }
+
+        #child {
+            background-color: orange;
+            padding: 20px;
+        }
+
+        li {
+            margin: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>JavaScript DOM Events Practice</h1>
+
+    <!-- 1. onclick event -->
+    <h2>1. onclick Event</h2>
+
+    <button onclick="alert('Button clicked!')">
+        Click Me
+    </button>
+
+
+    <!-- 2. addEventListener -->
+    <h2>2. addEventListener()</h2>
+
+    <button id="btn">Click Here</button>
+
+
+    <!-- 3. Event Object -->
+    <h2>3. Event Object</h2>
+
+    <button id="eventBtn">Check Event</button>
+
+
+    <!-- 4. Mouse Events -->
+    <h2>4. Mouse Events</h2>
+
+    <button id="mouseBtn">Move Mouse Here</button>
+
+
+    <!-- 5. Keyboard Events -->
+    <h2>5. Keyboard Events</h2>
+
+    <input type="text" id="inputBox"
+    placeholder="Press any key">
+
+
+    <!-- 6. Event Bubbling and Capturing -->
+    <h2>6. Event Propagation</h2>
+
+    <div id="parent">
+        Parent Element
+
+        <div id="child">
+            Child Element
+            <button id="innerBtn">Click Child Button</button>
+        </div>
+    </div>
+
+
+    <!-- 7. preventDefault -->
+    <h2>7. preventDefault()</h2>
+
+    <a href="https://www.google.com" id="googleLink">
+        Open Google
+    </a>
+
+
+    <!-- 8. Event Delegation -->
+    <h2>8. Event Delegation</h2>
+
+    <ul id="languageList">
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>C++</li>
+        <li>Java</li>
+    </ul>
+
+
+    <!-- 9. Double Click -->
+    <h2>9. Double Click Event</h2>
+
+    <button id="doubleBtn">
+        Double Click Me
+    </button>
+
+
+    <script>
+
+        // 1. onclick event
+        // onclick is a property that handles a click event.
+        // See the button directly in HTML above.
+
+
+        // 2. addEventListener()
+        const button = document.querySelector('#btn');
+
+        button.addEventListener('click', function() {
+            alert("Hello! addEventListener is working.");
+        });
+
+
+        // 3. Event Object
+        const eventButton = document.querySelector('#eventBtn');
+
+        eventButton.addEventListener('click', function(event) {
+
+            console.log(event);
+
+            console.log("Event type:", event.type);
+
+            console.log("Target element:", event.target);
+
+            console.log("Mouse X:", event.clientX);
+
+            console.log("Mouse Y:", event.clientY);
+
+            console.log("MOUSE Z :",event.clientZ);
+
+        });
+
+
+        // 4. Mouse Events
+
+        const mouseButton = document.querySelector('#mouseBtn');
+
+        mouseButton.addEventListener('mouseover', function() {
+            console.log("Mouse entered the button");
+        });
+
+        mouseButton.addEventListener('mouseout', function() {
+            console.log("Mouse left the button");
+        });
+
+
+        // 5. Keyboard Events
+
+        const input = document.querySelector('#inputBox');
+
+        input.addEventListener('keydown', function(event) {
+
+            console.log("Key pressed:", event.key);
+
+        });
+
+        input.addEventListener('keyup', function(event) {
+
+            console.log("Key released:", event.key);
+
+        });
+
+
+        // 6. Event Bubbling and Capturing
+
+        const parent = document.querySelector('#parent');
+
+        const child = document.querySelector('#child');
+
+        const innerButton = document.querySelector('#innerBtn');
+
+
+        // Parent event - bubbling by default
+        parent.addEventListener('click', function() {
+            console.log("Parent clicked");
+        });
+
+
+        // Child event - bubbling by default
+        child.addEventListener('click', function() {
+            console.log("Child clicked");
+        });
+
+
+        // Button event
+        innerButton.addEventListener('click', function() {
+            console.log("Inner button clicked");
+        });
+
+
+        // To understand capturing, uncomment this:
+
+        /*
+        parent.addEventListener('click', function() {
+            console.log("Parent capturing");
+        }, true);
+        */
+
+
+        // 7. preventDefault()
+
+        const googleLink = document.querySelector('#googleLink');
+
+        googleLink.addEventListener('click', function(event) {
+
+            event.preventDefault();
+
+            console.log("Default navigation prevented");
+
+        });
+
+
+        // 8. Event Delegation
+
+        const list = document.querySelector('#languageList');
+
+        list.addEventListener('click', function(event) {
+
+            // Check whether the clicked element is an LI
+            if (event.target.tagName === 'LI') {
+
+                console.log("Selected language:", event.target.textContent);
+
+            }
+
+        });
+
+
+        // 9. Double Click Event
+
+        const doubleButton = document.querySelector('#doubleBtn');
+
+        doubleButton.addEventListener('dblclick', function() {
+
+            alert("You double-clicked the button!");
+
+        });
+
+    </script>
+
+</body>
+</html>

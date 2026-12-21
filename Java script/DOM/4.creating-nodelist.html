@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creation of New Element</title>
+</head>
+<body  style="color : #fff ; background-color: #212121 ;">
+    
+</body>
+<script>
+    const div = document.createElement('div')
+    console.log(div)
+    div.className = "Class"
+    div.id = Math.round(Math.random()*10+1)
+    
+    // if we want to add multiple attribute at the same time 
+    div.setAttribute("Title" , "hello")
+
+    div.style.backgroundColor = "red"
+
+    // adding a text iside div with two ways 
+    // 1) using innerText direct method
+    // div.innerText = "hello my name is navtesh"
+
+    // 2) using createTextNode and then appendChild with its tag
+    const addNode = document.createTextNode('hello my name is navtesh')
+    div.appendChild(addNode)
+
+    // how to add the tag on webrowser web page 
+    document.body.appendChild(div)
+
+    //=========== creating a h1 tag ================
+    const h1 = document.createElement('h1')
+    console.log(h1)
+
+    h1.className = "Parent"
+    h1.id = "id1"
+
+    const AddText = document.createTextNode("these is upper class ")
+    h1.appendChild(AddText)
+    h1.style.size = '20px'
+    h1.style.color = 'yellow'
+    document.body.appendChild(h1)
+
+
+
+
+</script>
+</html>

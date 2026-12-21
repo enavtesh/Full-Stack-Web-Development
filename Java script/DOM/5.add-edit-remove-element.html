@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style = "color : #fff ; background-color: #212121;" >
+    <ul class="languages">
+        <li>C++</li>
+        <li>C#</li>
+        
+    </ul>
+</body>
+<script>
+    // ==================================== Creation of an element using DOM ======================
+    
+    // ========= 1st  Method ===========
+    // it takes more spaces 
+    function addLanguage(language){
+        const li = document.createElement('li');
+        li.innerHTML = `${language}`
+        document.querySelector('.languages').appendChild(li)
+    }
+    addLanguage("python")
+    addLanguage("js")
+
+    // ======== 2nd Mehtod============
+    // to reduce the psaces we choose another mehtod
+    /* noted => One important point: textContent and createTextNode() treat the input as text, not HTML. 
+     For example, if language is "<b>Ruby</b>", the browser displays those tags as text instead of creating a bold element.
+
+     to add text in li better approach appedn the text with li
+    */
+   function AddLanguage(language){
+        const li = document.createElement('li')
+        li.appendChild(document.createTextNode(language))
+        document.querySelector('.languages').appendChild(li)
+    }
+    AddLanguage("rubby")
+    AddLanguage("goolang")
+
+    // ============================================== Edit the element ===============================
+
+    const secondLang = document.querySelector('li:nth-child(2)');
+
+    // == 1st Method===
+    // secondLang.innerHTML = "Mojo" // these is not the correct method 
+    
+    // ==== 2nd Mthod ====
+
+    const newLi = document.createElement('li')   
+    // newLi.appendChild(document.createTextNode("typescript"))
+    newLi.textContent = "jango"
+    secondLang.replaceWith(newLi)
+
+    // ==== 3rd Method ====
+    const firstLang = document.querySelector('li:first-child')
+    firstLang.outerHTML = '<li> talwind CSS </li>'
+
+    // ==================================== remove the element ========================
+
+    const lastLang = document.querySelector('li:last-child')
+    lastLang.remove() // goolang is remove from here 
+</script>
+</html>

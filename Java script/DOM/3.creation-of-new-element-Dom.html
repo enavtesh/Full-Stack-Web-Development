@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="color : #fff ; background-color: #212121 ;">
+    <div class="parent">
+    <div class="day">monday</div>
+    <div class="day">tuesday</div>
+    <div class="day">wedenesday</div>
+    <div class="day">thursday</div>
+    </div>
+</body>
+<script>
+    const parent = document.querySelector('.parent')
+    // console.log(parent)
+    // console.log(parent.children)
+    // console.log(parent.nextElementSibling)
+    // console.log(parent.children[1].innerHTML)
+
+    parent.children[1].style.color = 'green'
+    parent.children[1].style.backgroundColor ='white'
+
+    parent.children[1].style.margin = "10px"
+    parent.children[0].style.padding = "2px"
+
+
+    
+//   accesing the parent element using child element
+const dayone = document.querySelector('.day') //here day is chil element and accessing the parent class
+console.log(dayone )
+console.log("\n");
+
+console.log(dayone.parentElement) //parent of select element
+
+console.log("nodes",parent.childNodes); // it gives us the node list 
+
+//====== conversion of Html collection into an array format======
+    // const arr = Array.from(parent.children)
+    // console.log(arr[0])
+
+// DOM element representation in the browser console, often displayed as an HTML element preview.
+//     console.log(arr[0].innerText)
+//     arr.forEach( (item) => console.log(item));
+     
+
+//    for (const element of arr) {
+//     console.log(element.innerText);
+//    }
+
+//    console.log(arr[0].style.color= 'red ' );
+//   arr[0].style.backgroundColor = "white";  
+
+//   console.log(parent.firstElementChild);
+//   console.log(parent.lastElementChild);
+
+
+
+
+</script>
+</html>

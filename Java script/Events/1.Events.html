@@ -1,0 +1,80 @@
+<!--  events in js 
+  events in js are sequetialy run 
+  but some eventa are not  sequential run those are exceptional case 
+
+  What is an Event in JavaScript?
+
+An event is an action or occurrence that happens in the browser, which JavaScript can detect and respond to.
+
+For example:
+- Clicking a button.
+- Moving the mouse over an element.
+- Pressing a keyboard key.
+- Typing something into an input field.
+- Submitting a form.
+- Loading a webpage.
+
+JavaScript allows us to listen for these events and execute a function when they occur.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Background Color Changer</h2>
+
+<button id="red" >Red</button>
+<button id="blue">Blue</button>
+<button id="green">Green</button>
+<button id="reset">Reset</button>
+<button id="yellow">yellow</button>
+<button id="clickMe">ClickMe</button>
+</body>
+<script>
+    // ====== these is the incorrect method in the js so we use events ====
+    // document.getElementById('red').onclick = function () {
+    //     alert("hello red here ");
+    // }
+  //============================== EVENTS =============================================
+
+  /*==============================1. addEventListener()=====================
+
+addEventListener() is a JavaScript method used to attach an event handler to an HTML element.
+
+In simple words, it tells JavaScript:-
+"When this particular event happens on this element, execute this function."
+
+Syntax
+element.addEventListener(event, function, useCapture);
+
+Here, event is a parameter of the callback function.
+  */
+// by default we create the false value 
+
+const btn = document.getElementById('red').addEventListener('click' , function(e){
+alert("click on red say red")
+} , false)
+
+// here e => event Object having pointer type event 
+// ===============================Multiple Event Listner===========================
+// attach the multiplt events to the same listner 
+
+const btn1 = document.getElementById('reset');
+
+btn1.addEventListener('click', function(e) {
+    alert('donot click these')
+});
+
+btn1.addEventListener('click', function(e) {
+   alert("Second function");
+});
+
+btn1.addEventListener('click', function(e) {
+  alert("Third function");
+});
+
+

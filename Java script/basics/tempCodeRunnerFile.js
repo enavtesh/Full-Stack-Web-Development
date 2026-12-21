@@ -1,0 +1,1 @@
+  console.log(myDate.getMonth()+1) // bcz in code month will start from zero

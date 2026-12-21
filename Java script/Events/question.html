@@ -1,0 +1,82 @@
+<!--  add thge picture and then hide all the pictureusing objectEvent-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiding Photos</title>
+</head>
+<body>
+    <div id = "images">
+        Multiple images
+
+        <ul id="animalImages">
+            <li>working images</li>
+            <li id="image1"><img src="https://picsum.photos/400/300?random=1&utm_source=chatgpt.com" alt=""></li>
+            <li id="image2"><img src="https://picsum.photos/400/300?random=2&utm_source=chatgpt.com" alt=""></li>
+            <li id="image3"><img src="https://picsum.photos/400/300?random=4&utm_source=chatgpt.com" alt=""></li>
+            <li id="image4"><img src="https://picsum.photos/400/300?random=2&utm_source=chatgpt.com" alt=""></li>
+        </ul>
+    </div>
+</body>
+<script>
+// document.querySelector('#animalImages').addEventListener('click' , function(e) {
+//     console.log(e.target.parentNode);
+//     let removeIt = e.target.parentNode;
+
+    // removeIt.remove()   
+    
+/*   // ==== Noted =======
+if i run  the above query to remove images and then click on 1st li the whole images will be disappeard,
+ so we have to use different method
+
+ */
+// so we reomve with help of their tag name 
+// console.log(e.target.tagName);
+
+// if(e.target.tagName === "IMG"){
+//     removeIt.parentNode.removeChild(removeIt)
+// }
+// })                
+                         // ====== OR =======
+
+// ==== directly we can remove the image from our li using these method=========
+//    removeIt.parentNode.removeChild(removeIt)
+
+
+const animalImages = document.querySelector('#animalImages');
+
+let removedImages = [];
+
+// Double click on an image to remove it
+animalImages.addEventListener('click', function(e) {
+
+    if (e.target.tagName === "IMG") {
+
+        let removeIt = e.target.parentNode;
+
+        removedImages.push(removeIt);
+        console.log("image Removed")
+        removeIt.remove();
+
+    }
+
+});
+
+// Double click anywhere on the browser to restore images
+document.addEventListener('dblclick', function(e) {
+
+    if (e.target.tagName !== "IMG" && removedImages.length > 0) {
+
+        let restoreImage = removedImages.shift();
+        console.log("restore Image")
+        animalImages.appendChild(restoreImage);
+
+    }
+
+});
+
+
+</script>
+</html>

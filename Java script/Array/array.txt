@@ -1,0 +1,83 @@
+An Array is an object type designed for storing data collections.
+
+# Key characteristics of JavaScript arrays are:
+
+Elements: An array is a list of values, known as elements.
+
+Ordered: Array elements are ordered based on their index.
+
+Zero indexed: The first element is at index 0, the second at index 1, and so on.
+
+Dynamic size: Arrays can grow or shrink as elements are added or removed.
+
+Heterogeneous: Arrays can store elements of different data types (numbers, strings, objects and other arrays).
+
+
+
+# 
+Why Use Arrays?
+If you have a list of items (a list of car names, for example), storing the names in single variables could look like this:
+
+let car1 = "Saab";
+let car2 = "Volvo";
+let car3 = "BMW";
+
+#
+Creating an Array
+Using an array literal is the easiest way to create a JavaScript Array.
+
+Syntax:
+const array_name = [item1, item2, ...];    
+
+#
+You can also create an empty array, and provide elements later:
+
+Example
+const cars = [];
+cars[0]= "Saab";
+cars[1]= "Volvo";
+cars[2]= "BMW";
+
+#
+Using the JavaScript Keyword new
+The following example also creates an Array, and assigns values to it:
+
+Example
+const cars = new Array("Saab", "Volvo", "BMW");
+
+#
+Accessing Array Elements
+You access an array element by referring to the index number:
+
+const cars = ["Saab", "Volvo", "BMW"];
+let car = cars[0];
+
+Note:--- Array indexes start with 0.
+[0] is the first element. [1] is the second element.
+
+#
+Changing an Array Element
+This statement changes the value of the first element in cars:
+Example
+const cars = ["Saab", "Volvo", "BMW"];
+cars[0] = "Opel";
+
+
+# 
+properties of array :
+1)  Length: no of elements present in array 
+2) typeof array : it defines the type of array 
+
+#
+Converting an Array to a String
+The JavaScript method toString() converts an array to a string of (comma separated) array values.
+
+Example
+const fruits = ["Banana", "Orange", "Apple", "Mango"];
+document.getElementById("demo").innerHTML = fruits.toString();
+
+Result:
+Banana,Orange,Apple,Mango
+
+
+#
